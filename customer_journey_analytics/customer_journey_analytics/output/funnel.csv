@@ -1,0 +1,6 @@
+stage,customers,step_conversion_%,overall_conversion_%,drop_off_%
+Visit,2000,,100.0,
+Product View,1391,69.6,69.6,30.4
+Add to Cart,764,54.9,38.2,45.1
+Checkout,454,59.4,22.7,40.6
+Purchase,358,78.9,17.9,21.1
